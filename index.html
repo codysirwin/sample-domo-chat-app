@@ -1,0 +1,96 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask ...</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&amp;display=swap">
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+    <div class="header-section">
+        <div class="header-content">
+            <div class="header-icon">
+                <img class="main-logo" src="images/commBank-logo.svg">
+            </div>
+            <div class="header-text">
+                <h2>Ask ...</h2>
+            </div>
+        </div>
+    </div>
+    <main class="container">
+
+        <div class="chat-container">
+            <div class="chat-header">
+                <!-- <h2>Ask Luke</h2> -->
+                Ask me anything about ...
+            </div>
+
+            <!-- Chat messages will appear here -->
+            <div id="chat-messages" class="chat-messages">
+                <div class="bot-message">
+                    <div class="message-content">
+                        Hi! I'm ... What can I help you with today?
+                    </div>
+                </div>
+
+                <!-- Suggestion questions in chat area -->
+                <div id="suggestions-container" class="suggestions-container">
+                    <div class="suggestions-intro">Here are some questions you can ask:</div>
+                    <div class="suggestion-question">What are some interesting trends in the economy?</div>
+                    <div class="suggestion-question">What risks should I be aware of?</div>
+                    <div class="suggestion-question">What are the major impacts of lower interest rates?</div>
+                    <div class="suggestion-question">How many interest rate cuts are expected the year?</div>
+                    <div class="suggestion-question">What is the current trimmed mean cpi?</div>
+                </div>
+            </div>
+
+            <div id="loading-indicator" class="hidden">
+                <div class="typing-indicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <!-- Results container (hidden by default) -->
+            <div id="results-container" class="results-container">
+                <div class="results-header">
+                    <h3>Search Results</h3>
+                    <button id="close-results" class="close-button">✕</button>
+                </div>
+                <div id="results-list" class="results-list"></div>
+            </div>
+
+            <!-- Chat input area -->
+            <div class="chat-input-container">
+                <div class="input-container">
+                    <input type="text" id="chat-input" placeholder="Ask me about the economy..." autocomplete="off">
+                </div>
+                <button id="send-button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="send-icon">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Domo.js utils -->
+    <script src="https://unpkg.com/ryuu.js@4.6.0/dist/domo.js" integrity="sha384-YYsd9wQ+wDlUWhvpfGdptxmNYIqBC+52oJtWgPKJadbs3sSFTY/+ZotPbEHTTRWz" crossorigin="anonymous">
+    </script>
+
+    <!-- Load modules in correct order -->
+    <script src="js/modules/utils.js"></script>
+    <script src="js/modules/clipboard.js"></script>
+    <script src="js/modules/query-analyzer.js"></script>
+    <script src="js/modules/parser.js"></script>
+    <script src="js/modules/api.js"></script>
+    <script src="js/modules/results.js"></script>
+    <script src="js/modules/chat.js"></script>
+    <script src="js/main.js"></script>
+
+
+
+
+</body></html>
